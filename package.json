@@ -1,0 +1,59 @@
+{
+  "name": "jekyll-site-manager",
+  "version": "1.0.0",
+  "description": "A powerful CLI for managing Jekyll-based websites",
+  "main": "index.js",
+  "bin": {
+    "jekyll-site-manager": "./index.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "echo \"Building...\"",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "jekyll",
+    "cli",
+    "blog",
+    "static-site",
+    "github-pages",
+    "site-manager"
+  ],
+  "author": "Bruce Fang",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.0.0",
+    "inquirer": "^9.2.0",
+    "chalk": "^5.2.0",
+    "fs-extra": "^11.1.0",
+    "glob": "^10.2.0",
+    "axios": "^1.4.0",
+    "yaml": "^2.2.0",
+    "marked": "^5.0.0",
+    "html-minifier": "^4.0.0",
+    "clean-css": "^5.3.0",
+    "uglify-js": "^3.17.0",
+    "imagemin": "^8.0.0",
+    "imagemin-mozjpeg": "^10.0.0",
+    "imagemin-pngquant": "^9.0.0",
+    "SVGO": "^3.0.0",
+    "dotenv": "^16.0.0",
+    "node-fetch": "^3.3.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brucestudios/jekyll-site-manager.git"
+  },
+  "bugs": {
+    "url": "https://github.com/brucestudios/jekyll-site-manager/issues"
+  },
+  "homepage": "https://github.com/brucestudios/jekyll-site-manager#readme"
+}
